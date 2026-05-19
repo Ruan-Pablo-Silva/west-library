@@ -24,6 +24,7 @@
 - Runtime dependencies:
   - `spring-boot-starter-data-jpa` (JPA/Hibernate)
   - `org.postgresql:postgresql` (Postgres JDBC driver)
+  - `spring-boot-starter-flyway` / `org.flywaydb:flyway-core:12.5.0` (database migrations; required for PostgreSQL 18 compatibility)
 - Development conveniences:
   - `spring-boot-devtools` (auto-restart)
   - `lombok` (annotation-driven boilerplate reduction)
