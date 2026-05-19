@@ -1,0 +1,29 @@
+# Environment variables (sensitive data)
+.env
+Backend/.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Build artifacts
+Backend/target/
+node_modules/
+dist/
+build/
+
+# Dependencies
+*.class
+*.jar
+*.war
+
+# Maven
+.m2/
+
+# Logs
+*.log
+logs/
