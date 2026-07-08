@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-Application<west-library>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.west_library.Application",
+            "projectName": "west-library",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}

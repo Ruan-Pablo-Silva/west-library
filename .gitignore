@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+Backend/target/
+frontend/build/
+
+# Local environment
+.env
+.env.*
+!.env.example
+
+# AI / agent local artifacts
+.ai/local/
+.ai/tmp/
+.ai/cache/
+.ai/logs/
+.ai/private/
+*.local.md

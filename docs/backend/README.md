@@ -1,11 +1,11 @@
 # Backend (Spring Boot)
 
 ## Current state
-- Minimal Spring Boot service with a single entrypoint: `Backend/src/main/java/com/ruanpablo/west_library/Application.java`.
+- Minimal Spring Boot service with a single entrypoint: `Backend/src/main/java/com/west_library/Application.java`.
 - No entities/controllers exist yet.
 
 ## Key locations
-- **Application entrypoint:** `Backend/src/main/java/com/ruanpablo/west_library/Application.java`
+- **Application entrypoint:** `Backend/src/main/java/com/west_library/Application.java`
 - **Configuration:** `Backend/src/main/resources/application.properties` (currently empty)
 - **Maven build:** `Backend/pom.xml`
 
@@ -15,7 +15,7 @@
 - Package jar: `./mvnw package`
 
 ## Conventions
-- Keep all code under package `com.ruanpablo.west_library`.
+- Keep all code under package `com.west_library`.
 - Use Lombok (e.g., `@Data`, `@Builder`, `@RequiredArgsConstructor`) to reduce boilerplate.
 - Add Spring components (`@Service`, `@Repository`, `@RestController`) under the same package so component scanning works out of the box.
 

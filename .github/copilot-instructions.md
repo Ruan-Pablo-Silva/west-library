@@ -1,50 +1,12 @@
 # Copilot Instructions for west-library
 
-## 🧩 Big Picture (What this repo is)
-- This is a **Spring Boot** backend service (Java 17) using **Spring Data JPA** and targeting **PostgreSQL** at runtime.
-- The entire application is in `Backend/src/main/java/com/ruanpablo/west_library`, with the Spring Boot entrypoint in `Application.java`.
-- Currently this is a minimal scaffold: there are no entities/controllers yet, but any additions should live under the same package (no cross-package split is present).
-
-## ⚙️ Build & Run (Developer workflows)
-- Build and test (recommended):
-  - `./mvnw clean test`
-- Run locally (Spring Boot):
-  - `./mvnw spring-boot:run`
-- Create an executable jar:
-  - `./mvnw package`
-
-> Note: Maven wrapper (`mvnw`) is the supported way to run builds; do not assume system `mvn` is installed.
-
-## 🧪 Tests
-- There is a single sanity test in `Backend/src/test/java/com/ruanpablo/west_library/ApplicationTests.java` that verifies the Spring context loads.
-- Add tests under `src/test/java/com/ruanpablo/west_library/` following the same package structure.
-
-## 🔗 Dependencies & Integrations
-- Runtime dependencies:
-  - `spring-boot-starter-data-jpa` (JPA/Hibernate)
-  - `org.postgresql:postgresql` (Postgres JDBC driver)
-- Development conveniences:
-  - `spring-boot-devtools` (auto-restart)
-  - `lombok` (annotation-driven boilerplate reduction)
-
-> When adding new JPA entities/repositories, expect the real database to be PostgreSQL; tests may use in-memory setups via Spring Boot test slice configurations.
-
-## 🧭 Project-specific conventions
-- Package root: `com.ruanpablo.west_library` (keep all sources under this namespace).
-- Use Lombok annotations (e.g., `@Data`, `@Builder`, `@RequiredArgsConstructor`) to avoid boilerplate. Ensure IDE annotation processing is enabled.
-- Configuration is sourced from `Backend/src/main/resources/application.properties` (currently empty).
-
-## 🛠️ What to do when adding new features
-- Add new domain classes (entities, DTOs, etc.) under `com.ruanpablo.west_library`.
-- Add Spring components (`@Service`, `@Repository`, `@RestController`) in the same package to allow component scanning without extra config.
-- If you add config properties, place them in `application.properties` and reference via `@Value` or `@ConfigurationProperties`.
-
-## 📌 Notes for AI agents
-- Don’t assume any existing REST endpoints or entities; the repo is a starting point.
-- Keep modifications localized to the `Backend/` module unless adding new modules or services.
-- The only “entrypoint” is `Application.main` in `Backend/src/main/java/com/ruanpablo/west_library/Application.java`.
-
----
-
-### ✅ Feedback request
-If any section feels unclear or if there are hidden conventions I missed (e.g., specific database setup, deployment patterns, or branch workflows), please point them out so I can improve this guide.
+- This repository contains a Spring Boot backend in Backend/ and a React frontend in frontend/.
+- Keep Java sources in the backend source tree and follow the existing package structure.
+- Use the Maven wrapper for build and test commands: ./mvnw clean test, ./mvnw spring-boot:run, and ./mvnw package.
+- For new backend features, add classes in the same package and use Spring annotations such as @Service, @Repository, or @RestController.
+- For frontend work, keep changes inside frontend/src unless a new top-level module is required.
+- Prefer minimal, localized changes and avoid introducing unrelated dependencies.
+- Use AI as a coding assistant, not as a substitute for architecture or product decisions.
+- Keep reusable AI guidance in .ai/ and repository-wide instructions in .github/copilot-instructions.md.
+- Do not commit secrets, credentials, local experiments, or private notes. Keep those in ignored local paths such as .ai/local/.
+- When AI suggests changes, review them carefully, verify the build/tests, and keep the final code understandable and maintainable.

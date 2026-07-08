@@ -21,7 +21,7 @@ This project aims to keep documentation useful, actionable, and easy to follow �
 
 - Avoid vague verbs like "updated", "fixed", "added" unless you’re describing a historical change log. Instead, describe current behavior and intent.
 - Use section headings to separate: purpose, where the code lives, how it works, and how to change it.
-- When referring to files, use exact paths (e.g., `Backend/src/main/java/com/ruanpablo/west_library/Application.java`).
+- When referring to files, use exact paths (e.g., `Backend/src/main/java/com/west_library/Application.java`).
 
 ## 🗂 Where to put documentation
 
