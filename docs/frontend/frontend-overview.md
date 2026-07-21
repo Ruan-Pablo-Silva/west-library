@@ -1,37 +1,38 @@
-# Frontend (React)
+# Frontend Overview
 
 ## Current state
-- Basic Create React App–style scaffold in `frontend/`.
-- No UI logic or routing yet.
+- The frontend is a lightweight React + Tailwind scaffold.
+- The current visible screen is a login view rendered from `frontend/src/components/LoginView.js`.
+- There is no router, API client, or state-management layer in place yet.
 
 ## Key locations
-- **App root:** `frontend/src/App.js`
-- **Entry point:** `frontend/src/index.js`
-- **Static html:** `frontend/public/index.html`
+- **Application entry:** `frontend/src/App.js`
+- **UI entry point:** `frontend/src/index.js`
+- **Login UI:** `frontend/src/components/LoginView.js`
+- **Global styling:** `frontend/src/index.css`
+- **Static HTML shell:** `frontend/public/index.html`
+- **Tailwind configuration:** `frontend/tailwind.config.js`
+- **PostCSS configuration:** `frontend/postcss.config.js`
 
 ## Developer workflow
 - Install dependencies: `npm install`
-- Start dev server: `npm start`
+- Start the development server: `npm start`
+- Create a production build: `npm run build`
 
 ## Frontend standards & tooling
-This project uses **Tailwind CSS v3** for styling and **Create React App** (CRA) for the dev environment.
+- The project uses **React** with **Create React App**.
+- Styling is handled with **Tailwind CSS v3**.
+- The app currently relies on CSS custom properties and utility classes to define the visual theme.
 
-### Tailwind + PostCSS
-- Tailwind config: `frontend/tailwind.config.js`
-- PostCSS config: `frontend/postcss.config.js`
-- Tailwind is enabled via `frontend/src/index.css` (`@tailwind base; @tailwind components; @tailwind utilities;`).
+## Environment notes
+- Node version management is handled through `frontend/.nvmrc`.
+- The local development watcher configuration lives in `frontend/.env.development`.
 
-### Live reload / fast refresh
-- CRA uses React Fast Refresh by default.
-- For some environments (Docker, remote mounts, WSL), the file watcher may not fire reliably. A polling-based watcher is enabled in:
-  - `frontend/.env.development`:
-    - `CHOKIDAR_USEPOLLING=true`
-    - `FAST_REFRESH=true`
+## Design direction
+- The current interface uses a warm, accessible visual style with rounded cards, soft shadows, and a simple single-screen login workflow.
+- This is a good baseline for adding more pages and shared components later.
 
-## Notes
-- Node version is managed via `.nvmrc` (recommended to use `nvm install && nvm use`).
-- Add UI components under `frontend/src/components`.
-
-## Next steps (when ready)
-- Add routing via `react-router-dom`.
-- Add shared API client to call backend endpoints.
+## Next steps
+- Add routing for the main library flow.
+- Introduce a shared API layer for backend communication.
+- Split reusable UI into more focused component modules as the app grows.

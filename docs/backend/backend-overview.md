@@ -1,38 +1,26 @@
-# Backend (Spring Boot)
+# Backend Overview
 
 ## Current state
-- Minimal Spring Boot service with a single entrypoint: `Backend/src/main/java/com/west_library/Application.java`.
-- No entities/controllers exist yet.
+- The backend is a minimal Spring Boot application with a single entrypoint in `Backend/src/main/java/com/west_library/Application.java`.
+- At the moment, there are no business controllers, entities, or persistence mappings defined yet.
+- The project is still in an early bootstrap phase rather than a full API-ready service.
 
 ## Key locations
 - **Application entrypoint:** `Backend/src/main/java/com/west_library/Application.java`
-- **Configuration:** `Backend/src/main/resources/application.properties` (currently empty)
-- **Maven build:** `Backend/pom.xml`
+- **Runtime configuration:** `Backend/src/main/resources/application.properties`
+- **Build definition:** `Backend/pom.xml`
+- **Bootstrap test:** `Backend/src/test/java/com/west_library/ApplicationTests.java`
 
 ## Developer workflow
-- Build + test: `./mvnw clean test`
+- Build and test: `./mvnw clean test`
 - Run locally: `./mvnw spring-boot:run`
-- Package jar: `./mvnw package`
+- Package a runnable jar: `./mvnw package`
 
-## Conventions
-- Keep all code under package `com.west_library`.
-- Use Lombok (e.g., `@Data`, `@Builder`, `@RequiredArgsConstructor`) to reduce boilerplate.
-- Add Spring components (`@Service`, `@Repository`, `@RestController`) under the same package so component scanning works out of the box.
+## Backend conventions
+- Keep backend code under the `com.west_library` package structure.
+- Add Spring-managed components with annotations such as `@Service`, `@Repository`, or `@RestController`.
+- Prefer narrow, focused classes and keep business logic explicit rather than mixing UI concerns into the backend.
 
-## UI / Design Notes (mobile-first)
-The frontend is designed mobile-first and uses a warm, natural palette with accessible typography. The following are the default design tokens used in the reference HTML example:
-
-- **Primary color:** `#ec9213`
-- **Background (light):** `#f8f7f6`
-- **Background (dark):** `#221a10`
-- **Text (light theme):** `#0f172a` (approx. `text-slate-900`)
-- **Text (dark theme):** `#f1f5f9` (approx. `text-slate-100`)
-- **Font family:** `Be Vietnam Pro`, fallback `sans-serif`
-- **Icon font:** Material Symbols Outlined
-- **Border radius:** `1rem` default, `2rem` large, `3rem` xl, `9999px` full
-
-> The frontend uses Tailwind CSS with a mobile-first responsive layout. Layout/spacing tends toward generous padding, rounded corners, and soft shadows to support a tactile, “woodland” aesthetic.
-
-## Future notes (when adding features)
-- When adding JPA entities/repositories, expect runtime to use Postgres.
-- Tests can use Spring Boot test slices and in-memory databases.
+## What to expect next
+- When backend features are added, the service will likely grow into a REST API layer backed by Spring Data and a relational database.
+- For now, the most important thing is to keep the backend structure predictable as new modules are introduced.

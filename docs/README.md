@@ -17,4 +17,4 @@ This directory is the project’s documentation home. Keep it organized by audie
 
 ## Keep this directory tidy
 
-When adding new documentation, prefer one clear file per concern instead of creating a second generic `README.md` everywhere.
+When adding documentation, prefer one clear file per concern instead of stacking multiple generic `README.md` files. The naming should announce the topic immediately so the docs remain easy to scan.
