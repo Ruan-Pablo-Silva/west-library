@@ -26,7 +26,8 @@ This project aims to keep documentation useful, actionable, and easy to follow �
 ## 🗂 Where to put documentation
 
 - **High-level architecture / how-to** → `docs/README.md`
-- **Backend-specific design / API contracts** → `docs/backend/README.md`
-- **Frontend-specific design / UX & UI patterns** → `docs/frontend/README.md`
+- **Backend-specific design / API contracts** → `docs/backend/backend-overview.md`
+- **Frontend-specific design / UX & UI patterns** → `docs/frontend/frontend-overview.md`
+- **Project docs rules** → `docs/documentation-guidelines.md`
 
 If you are documenting a new feature, choose the most relevant folder and keep the docs short and focused.
